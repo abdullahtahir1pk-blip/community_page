@@ -1,0 +1,457 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family : Arial ;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px ;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: static;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo img{
+    width: 60px;
+}
+.logo h2 {
+    font-size: 24px;
+    color: #333;
+}
+.nav-bar{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+.nav-bar li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 5px;
+}
+.nav-bar li a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 3px;
+    background: #007bff;
+    left: 0;
+    bottom: 0;
+    transition: 0.3s;
+}
+.nav-bar li a:hover::after{
+    width: 100%;
+}
+.contact-btn{
+    background: #007bff;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.contact-btn:hover{
+    background: #005fcc;
+    transform: translateY(-2px);
+}
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+/* Box style */
+.parent div {
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+/* 14 → big box (full width) */
+.div14 {
+    grid-column: 1 / 4;
+    height: 400px;
+    background-color: rgb(171, 134, 212);
+}
+p1{
+    color: rgb(243, 239, 239);
+    text-align: center;
+}
+.popular-spot{
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+.popular-spot h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #333;
+    position: relative;
+}
+.popular-spot h2::after{
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: #007bff;
+    display: block;
+    margin: 10px auto 0 ;
+    border-radius: 2px;
+}
+.cards-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.card{
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 170px 25px 25px 25px;
+    width: 300px;
+    transition: transform 0.3s ,box-shadow 0.3s;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+}
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150px; 
+    background: #007bff; 
+}
+.card h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #007bff;
+}
+.card p{
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 15px;
+}
+.card a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.card a:hover{
+    text-decoration: underline;
+}
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+@media(max-width : 992px){
+    .cards-container{
+        gap: 20px;
+    }
+}
+@media(max-width: 768px){
+    .cards-container{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+footer{
+    text-align: center;
+    color: brown;
+}
+.announcement{
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+.announcement h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #333;
+    position: relative;
+}
+.announcement h2::after{
+    content: "";
+    width: 60px;
+    height: 3px;
+    background: #007bff;
+    display: block;
+    margin: 10px auto 0 ;
+    border-radius: 2px;
+}
+.cards-box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.box{
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 300px;
+    transition: transform 0.3s ,box-shadow 0.3s;
+    text-align: left;
+    height: 220px;
+}
+.box h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #007bff;
+    text-align: left;
+}
+.box p{
+    font-size: 15px;
+    color: #555;
+    text-align: left;
+}
+.box p1{
+    font-size:6px ;
+    color: #555;
+    text-align: left;
+}
+.box a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.box a:hover{
+    text-decoration: underline;
+}
+.box:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+@media(max-width : 992px){
+    .cards-box{
+        gap: 20px;
+    }
+}
+@media(max-width: 768px){
+    .cards-box{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+footer {
+  background-color: #111;   
+  color: #fff;              
+  text-align: center;       
+  padding: 20px 0;          
+  margin-top: 40px;     
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+/* Contact Paage */
+.parents div {
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.div15 {
+    grid-column: 1 / 4;
+    height: 300px;
+    background-color: rgb(171, 134, 212);
+}
+p1{
+    color: rgb(243, 239, 239);
+    text-align: center;
+}
+.contact-container {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Left side form */
+.contact-form {
+    width: 50%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Red Border on dropdown like screenshot */
+.contact-form select {
+    border: 2px solid #e44;
+}
+
+/* Button */
+.contact-form button {
+    width: 100%;
+    background: #036bfc;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.contact-form button:hover {
+    background: #024cb3;
+}
+/* Right side info */
+.contact-info {
+    width: 40%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.contact-info h2 {
+    margin-bottom: 20px;
+}
+.contact-info p {
+    margin-bottom: 18px;
+    line-height: 1.6em;
+}
+/* Mobile */
+@media(max-width: 850px) {
+    .contact-container {
+        flex-direction: column;
+    }
+    .contact-form, .contact-info {
+        width: 100%;
+    }
+}
+.mapcontainer{
+    display: flex;
+    height: 400px;
+    padding-left: 30px;
+    padding-top: 30px;
+    padding-right: 30px;
+}
+.mapcontainer iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+
+
+
+
+
+
+/*newspage*/
+.parent-news div {
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+.div20 {
+    grid-column: 1 / 4;
+    height: 300px;
+    background-color: rgb(171, 134, 212);
+}
+p1{
+    color: rgb(243, 239, 239);
+    text-align: center;
+}
+/*eventpage*/
+.parent-event div {
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+.div30 {
+    grid-column: 1 / 4;
+    height: 300px;
+    background-color: rgb(171, 134, 212);
+}
+p1{
+    color: rgb(243, 239, 239);
+    text-align: center;
+}
+/*bussinessside*/
+.parent-bussiness div {
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    margin-top: 18px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+.div50 {
+    grid-column: 1 / 4;
+    height: 300px;
+    background-color: rgb(171, 134, 212);
+}
+p1{
+    color: rgb(243, 239, 239);
+    text-align: center;
+}
+/*resource section*/
+.parent-resource div {
+    color: white;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    margin-top: 18px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-bottom: 15px;
+}
+.div50 {
+    grid-column: 1 / 4;
+    height: 300px;
+    background-color: rgb(171, 134, 212);
+}
+p1{
+    color: rgb(243, 239, 239);
+    text-align: center;
+}

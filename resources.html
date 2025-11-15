@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Community Hub - Resource Center</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #eef0f3;
+      color: #2c2c2c;
+    }
+    .mainHeader a {
+      color: #d0ebff;
+      margin: 0 6px;
+      text-decoration: none;
+    }
+
+    .mainHeader a.current {
+      text-decoration: underline;
+    }
+
+    .holderBox {
+      padding: 18px;
+    }
+
+    .tabButtons {
+      max-width: 700px;
+      margin: auto;
+      margin-top: 15px;
+    }
+
+    .tabBtn {
+      background: #cccccc;
+      padding: 9px 18px;
+      border-radius: 5px 5px 0 0;
+      display: inline-block;
+      margin-right: 6px;
+      cursor: pointer;
+    }
+
+    input[type="radio"] {
+      display: none;
+    }
+
+    input:checked + label {
+      background: #005f9e;
+      color: white;
+    }
+
+    .infoArea {
+      background: white;
+      padding: 18px;
+      border: 1px solid #bdbdbd;
+      border-radius: 0 5px 5px 5px;
+      display: none;
+    }
+
+    #hTab:checked ~ #hCont {
+      display: block;
+    }
+
+    #eTab:checked ~ #eCont {
+      display: block;
+    }
+
+    #xTab:checked ~ #xCont {
+      display: block;
+    }
+
+    footer {
+      background: #2a2a2a;
+      padding: 25px;
+      margin-top: 35px;
+    }
+  </style>
+
+</head>
+<body>
+<header>
+        <div class = "logo">
+        <img src = "logo.svg">
+        <h2>Community Hub</h2>
+    </div>
+    <nav>
+        <ul class = "nav-bar">
+            <li><a href="index.html">Home</a></li>
+             <li><a href="news.html">News</a></li>
+             <li><a href="events.html">Events</a></li>
+              <li><a href="business.html">Business</a></li>
+               <li><a href="resources.html">Resource</a></li>
+                <li><a href="contact.html" class="contact-btn">Contact</a></li>
+        </ul>
+    </nav>
+    </header>
+    <div class="parent-resource">
+        <div class="div50">
+            <p1>
+                <h1>Resource Center</h1>
+                <br>
+                <h5>Access important resources for community members</h5></p1>
+            
+        </div>
+</div>
+  <div class="holderBox">
+    <br><br>
+    <h2>Useful Resources</h2>
+    <br>
+    <p>Choose any category to view information.</p>
+    <br><br>
+    <div class="tabButtons">
+
+      <input type="radio" id="hTab" name="rTabs" checked>
+      <label for="hTab" class="tabBtn">Health</label>
+
+      <input type="radio" id="eTab" name="rTabs">
+      <label for="eTab" class="tabBtn">Education</label>
+
+      <input type="radio" id="xTab" name="rTabs">
+      <label for="xTab" class="tabBtn">Emergency</label>
+
+      <div id="hCont" class="infoArea">
+        <h3>Health Help</h3>
+        <ul>
+          <li>City Family Clinic</li>
+          <li>Women Care Center</li>
+          <li>Mental Help Line: 0800-12345</li>
+        </ul>
+      </div>
+
+      <div id="eCont" class="infoArea">
+        <h3>Study & Learning</h3>
+        <ul>
+          <li>Public Library</li>
+          <li>Study Material Online</li>
+          <li>Evening Tuition Classes</li>
+        </ul>
+      </div>
+
+      <div id="xCont" class="infoArea">
+        <h3>Emergency Numbers</h3>
+        <ul>
+          <li>Rescue 1122</li>
+          <li>Local Police Station</li>
+          <li>Fire Brigade Office</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>IICT FALL 2025 PROJECT</p>
+  </footer>
+
+</body>
+</html>

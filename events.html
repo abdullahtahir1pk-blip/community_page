@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Community Hub - Events</title>
+   <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    
+
+    nav a {
+      color: #b7dfe8;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    nav a.active {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    .event {
+      background: white;
+      margin: 15px 0;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .event h3 {
+      margin: 5px 0;
+      color: #0077cc;
+    }
+
+    .event .category {
+      font-weight: bold;
+      color: #555;
+    }
+
+    .theme-toggle {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+    }
+
+    [data-theme="dark"] {
+      background-color: #222;
+      color: #eee;
+    }
+
+    [data-theme="dark"] .event {
+      background-color: #333;
+      color: #eee;
+    }
+  </style>
+  <script>
+    function toggleTheme() {
+      const html = document.documentElement;
+      const current = html.getAttribute("data-theme");
+      const next = current === "dark" ? "light" : "dark";
+      html.setAttribute("data-theme", next);
+      localStorage.setItem("theme", next);
+    }
+
+    window.onload = function() {
+      const saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.setAttribute("data-theme", saved);
+    };
+  </script>
+</head>
+<body>
+  <header>
+        <div class = "logo">
+        <img src = "logo.svg">
+        <h2>Community Hub</h2>
+    </div>
+    <nav>
+        <ul class = "nav-bar">
+            <li><a href="index.html">Home</a></li>
+             <li><a href="news.html">News</a></li>
+             <li><a href="events.html">Events</a></li>
+              <li><a href="business.html">Business</a></li>
+               <li><a href="resources.html">Resource</a></li>
+                <li><a href="contact.html" class="contact-btn">Contact</a></li>
+        </ul>
+    </nav>
+    </header>
+
+  <main>
+    <div class="parent-event">
+        <div class="div30">
+            <p1>
+                <h1>Local Events</h1>
+                <br>
+                <h5>Discover upcoming events in our community</h5></p1>
+            
+        </div>
+</div>
+<br><br>
+    <div class="event">
+      <p class="category">Community | 18 Dec 2025</p>
+      <h3>Annual Festival</h3>
+      <p>📍 Fast Nuces</p>
+      <p>Stage Performace, Food stalls, Games, and more! <br><strong>Time:</strong> 10 AM - 6 PM</p>
+    </div>
+<br>
+    <div class="event">
+      <p class="category">Educational | Nov 25, 2025</p>
+      <h3>Seminar</h3>
+      <p>📍 Fast Nuces</p>
+      <p>Learn definitive guide between Data Scientist, Data Analyst, and Data Engineer <br><strong>Time:</strong> 2 PM - 4 PM</p>
+    </div>
+<br>
+    <div class="event">
+      <p class="category">Digital Architect Conference | Nov 18</p>
+      <h3>Partcipation Certificates</h3>
+      <p>📍 Fast Nuces</p>
+      <p>All skill levels welcome. <br><strong>Time:</strong> 8 AM - 10 AM</p>
+    </div>
+<br>
+    <div class="event">
+      <p class="category">Cultural | Nov 30, 2025</p>
+      <h3>Adventure Gala</h3>
+      <p>📍 Fast Nuces</p>
+      <p>Mehndi Stalls, Pottery Making and Paitings <br><strong>Time:</strong> 6 PM - 9 PM</p>
+    </div >
+<br>
+    <div class="event">
+      <p class="category">Business | Dec 8, 2025</p>
+      <h3>Innovative Technology</h3>
+      <p>📍 Fast Nuces</p>
+      <p>EV Bikes Stalls and a professional talk on innovative purchasing stratergies  <br><strong>Time:</strong> 6 PM - 8:30 PM</p>
+    </div>
+  </main>
+<footer>
+  <p>IICT FALL 2025 PROJECT</p>
+</footer>
+</body>
+</html>
